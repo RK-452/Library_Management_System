@@ -47,47 +47,8 @@ The system provides separate interfaces for administrators and users, allowing e
 
 ## Project Structure
 
-library_management/
-│
-├── admin/
-│   ├── authors/
-│   │   ├── add_author.php
-│   │   ├── view_author.php
-│   │   ├── update_author.php
-│   │   └── delete_author.php
-│   │
-│   ├── categories/
-│   │   ├── add_category.php
-│   │   ├── view_category.php
-│   │   ├── update_category.php
-│   │   └── delete_category.php
-│   │
-│   ├── publishers/
-│   │   ├── add_publisher.php
-│   │   ├── view_publisher.php
-│   │   ├── update_publisher.php
-│   │   └── delete_publisher.php
-│   │
-│   ├── ad_dashboard.php
-│   ├── add_book.php
-│   ├── view_book.php
-│   ├── update_book.php
-│   ├── delete_book.php
-│   ├── manage_users.php
-│   ├── deleteuser.php
-│   ├── view_trsnsactions.php
-│   ├── update.php
-│   └── delete.php
-│
-├── borrow.php
-├── dashboard.php
-├── db.php
-├── index.php
-├── login.php
-├── logout.php
-├── register.php
-├── requestcheck.php
-└── return.php
+<img width="387" height="696" alt="image" src="https://github.com/user-attachments/assets/7075ddee-2627-4a43-97b6-c7fe8990063f" />
+
 
 ## Project Setup
 
